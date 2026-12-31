@@ -1,0 +1,7 @@
+{
+  "name": "Checkers",
+  "about": "The regular game, until you change the rules.",
+  "color": "#7ddb9a",
+  "skill": "Strategy",
+  "scene": "checkers.tscn"
+}

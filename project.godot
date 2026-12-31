@@ -1,0 +1,25 @@
+; Made with Godot 4. Open this folder in the Godot project manager and press Play.
+config_version=5
+
+[application]
+
+config/name="Empty Door Starter Kit"
+config/description="A small hall full of doors. Every folder in games/ is a door."
+run/main_scene="res://core/hall.tscn"
+config/features=PackedStringArray("4.4", "GL Compatibility")
+
+[autoload]
+
+Skills="*res://core/skills.gd"
+Market="*res://core/market.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

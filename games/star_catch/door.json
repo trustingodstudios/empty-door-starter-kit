@@ -1,0 +1,7 @@
+{
+  "name": "Star Catch",
+  "about": "Catch what falls. Thirty seconds.",
+  "color": "#7fb4ff",
+  "skill": "Fishing",
+  "scene": "star_catch.tscn"
+}

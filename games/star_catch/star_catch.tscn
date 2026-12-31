@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://games/star_catch/star_catch.gd" id="1"]
+
+[node name="StarCatch" type="Node"]
+script = ExtResource("1")
